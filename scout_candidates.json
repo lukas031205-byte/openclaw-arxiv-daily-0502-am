@@ -1,0 +1,32 @@
+[
+  {
+    "title": "Agentic World Modeling: Foundations, Capabilities, Laws, and Beyond",
+    "arxiv": "2604.22748",
+    "date": "2026-04-28",
+    "why": "提出 world models 三层能力分级体系（L1预测器/L2模拟器/L3进化器）和四类法律机制，是目前最系统的 agentic AI world modeling 综述框架"
+  },
+  {
+    "title": "Agentic AI for Remote Sensing: Technical Challenges and Research Directions",
+    "arxiv": "2604.24919",
+    "date": "2026-04-30",
+    "why": "指出通用 agentic AI 在遥感/地理空间场景中的结构性失效原因，提出 EO-native agent 设计原则，填补了领域空白"
+  },
+  {
+    "title": "Towards Training a Multimodal Agentic Search Model from Scratch",
+    "arxiv": "2604.14029",
+    "date": "2026-04-15",
+    "why": "提出 Agentic Seeding 和 V-Fold 自适应历史压缩机制，POINTS-Seeker-8B 在 6 个 benchmark 上达 SOTA，多模态 agent 训练新范式"
+  },
+  {
+    "title": "Long-horizon Agentic Multimodal Search",
+    "arxiv": "2604.12890",
+    "date": "2026-04-14",
+    "why": "LMM-Searcher 通过文件外存方案突破 100-turn 长视野搜索，MIT 团队，代码即将开源，多跳跨模态推理标杆工作"
+  },
+  {
+    "title": "The Cartesian Cut in Agentic AI",
+    "arxiv": "2604.07745",
+    "date": "2026-04-09",
+    "why": "理论层分析 LLM-based agent 的 control integration bottleneck，提出 Cartesian agency vs integrated agency 的设计权衡，对理解 agent 架构很有价值"
+  }
+]

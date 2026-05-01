@@ -1,0 +1,63 @@
+```json
+[
+  {
+    "arxiv": "2604.07745",
+    "relevance": 9,
+    "contribution": "提出 LLM-based agent 中 control integration bottleneck 的 Cartesian Cut 理论——感知-行动-反馈的整合缺失是核心瓶颈",
+    "soundness": "high",
+    "weaknesses": [
+      "Cartesian Cut 名称暗示继承自 Descartes / dualism——需要确认不是玩概念而是真正引用了认知科学/控制理论的对应理论结构",
+      "Control integration bottleneck 是真实的技术瓶颈还是哲学性批评？若是前者，需要 formalization 或实验验证；若是后者，则对 KAS 工程方向直接影响有限",
+      "已发布论文中关于 grounding problem / symbol anchoring 的 literature 未被引用——需要确认是否构成真正的理论贡献",
+      "日期最老（Apr 9）但若内容扎实，应已获得一定引用关注"
+    ],
+    "kas_relevance": "与 world models 和 agentic AI 核心瓶颈直接相关；理论分析类 paper 若 soundness high，对理解当前 LLM agent 失败模式有重要价值——KAS LLM reasoning 方向的关键理论基础",
+    "read_priority": "high",
+    "kernel_originality": "high",
+    "kernel_tech_soundness": "low",
+    "kernel_kas_fit": "agentic AI",
+    "kernel_research_idea_potential": "medium",
+    "kernel_submission_potential": "possible",
+    "kernel_next_step": "精读价值低：position paper。如做 agentic AI architecture 方向可引用其 framing 作 motivation，但 follow-up 需自行设计实验。"
+  },
+  {
+    "arxiv": "2604.14029",
+    "relevance": 8,
+    "contribution": "Agentic Seeding + V-Fold 训练策略，POINTS-Seeker-8B 从头训练达 SOTA",
+    "soundness": "medium-high",
+    "weaknesses": [
+      "从头训练（from scratch）+ 达 SOTA —— 需要明确是否真的无预训练（从头训一个 8B 模型在有限数据上达 SOTA 是极强claim，需要极详尽的 ablations 支持）",
+      "V-Fold 交叉验证作为贡献点：通常 V-Fold 是验证策略而非方法本身，若为主创新点需要有充分论证",
+      "Agentic Seeding 的定义和机制未在已知摘要中给出——无法判断是 curriculum learning、task decomposition 还是别的",
+      "POINTS-Seeker-8B 基准测试集的覆盖度和公平性未知（SOTA vs 哪些 baseline？）"
+    ],
+    "kas_relevance": "multimodal + agentic AI + 训练策略优化三角均有覆盖；若方法可迁移到其他 domain 的 agentic search 场景，有较高参考价值",
+    "read_priority": "high",
+    "kernel_originality": "medium-high",
+    "kernel_tech_soundness": "high",
+    "kernel_kas_fit": "multimodal/agentic AI",
+    "kernel_research_idea_potential": "high",
+    "kernel_submission_potential": "strong candidate",
+    "kernel_next_step": "最高优先级精读。Agentic Seeding（从 training stage 注入 agentic capability）是真正的 novel contribution，和 KAS 的 multimodal/agentic AI 方向高度契合。潜在 follow-up：能否把 Agentic Seeding 的思想迁移到 LLM reasoning（如 process reward / world model rollout）？能否在其他 backbone（Qwen2.5-VL、LLaMA-4-V）上复现 V-Fold？"
+  },
+  {
+    "arxiv": "2604.12890",
+    "relevance": 8,
+    "contribution": "LMM-Searcher 在文件外存场景突破 100-turn long-horizon multimodal search，MIT 团队，代码将开源",
+    "soundness": "high",
+    "weaknesses": [
+      "100-turn 边界是系统级 claim，需要明确评估指标（task completion rate? turn-level precision?）——abstract 未给出",
+      "文件外存（file external storage）场景具体指什么：filesystem / database / web storage？不同的 retrieval domain 对 multimodal grounding 要求差异巨大",
+      "代码开源承诺存在跳票风险，需要以已发布 code 为验证依据",
+      "MIT affiliation 是正面信号但不能替代方法论审查"
+    ],
+    "kas_relevance": "long-horizon reasoning + multimodal + agentic search 三项全中；100-turn 是目前已知的较长 horizon 里程碑之一；若代码真开源，reproducibility high",
+    "read_priority": "high",
+    "kernel_originality": "medium",
+    "kernel_tech_soundness": "medium-high",
+    "kernel_kas_fit": "multimodal/agentic AI",
+    "kernel_research_idea_potential": "medium-high",
+    "kernel_submission_potential": "possible",
+    "kernel_next_step": "次优先级精读。LMM-Searcher 的文件外存机制（UID-based visual proxy）是合理的 engineering solution，更值得关注的是 data synthesis pipeline（12K cross-modal multi-hop reasoning trajectories 的构建方法）。建议：看完 POINTS-Seeker 再决定是否 follow 这个方向。"
+  }
+]
